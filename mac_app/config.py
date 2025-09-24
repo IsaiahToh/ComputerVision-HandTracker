@@ -1,0 +1,39 @@
+"""
+Configuration settings and constants for the hand tracker application.
+"""
+
+# Screen and camera settings
+CAMERA_ID = 0
+MIN_DETECTION_CONFIDENCE = 0.7
+MIN_TRACKING_CONFIDENCE = 0.7
+MAX_NUM_HANDS = 2
+
+# Click and gesture timing settings
+CLICK_COOLDOWN = 0.2
+ZOOM_COOLDOWN = 0.1
+DOUBLE_CLICK_WINDOW = 0.5
+DOUBLE_CLICK_DISTANCE = 30
+HOLD_THRESHOLD = 0.3
+CURSOR_MOVE_INTERVAL = 2.0
+
+# Distance thresholds for gestures
+CLICK_DISTANCE_THRESHOLD = 11
+SCROLL_DISTANCE_THRESHOLD = 12
+DRAG_DEADZONE = 5
+
+# Control sensitivity
+VOLUME_SENSITIVITY = 0.005
+BRIGHTNESS_SENSITIVITY = 0.005
+SCROLL_SENSITIVITY = 10
+
+# UI settings
+OVERLAY_ALPHA = 1.0
+CONTROL_WINDOW_WIDTH = 250
+CONTROL_WINDOW_HEIGHT = 100
+STATUS_FONT_SIZE = 14
+
+# Colors for overlay
+HAND_CONNECTION_COLOR = "lime"
+FINGERTIP_COLOR = "red"
+JOINT_COLOR = "yellow"
+TEXT_COLOR = "white"
